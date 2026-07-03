@@ -1,0 +1,124 @@
+__________________________________________________________________________________CODE____________________________________________________________________________________________________
+package Practice;
+
+public class Practice2 {
+	
+	public static void main(String[] args) {
+		
+	int numbers=0, i,j,k;
+	System.out.println(" ");
+	System.out.println("Print a pattern where prime numbers are printed in a matrix (e.g., 5x5), and non-prime numbers are replaced with X.");	
+	System.out.println(" ");
+	
+			for(i=1;i<=5;i++) {
+				
+				for(j=1;j<=5;j++) {
+					int count=0;
+					numbers++;
+					for(k=1;k<=numbers;k++) {
+					    if(numbers%k==0) {
+						        count++;
+						 }
+					    
+					}
+					if(count==2) {
+						System.out.printf(numbers+"\t");
+					}
+					else {
+						System.out.printf("X \t");
+					}			
+					
+				}
+				System.out.println();
+				System.out.println(" ");
+		}
+
+  System.out.println(" ");
+  System.out.println("-----------------Write a code for Fibonacci Series-----------------");	
+  System.out.println(" ");
+  
+  			int a=1, b=0, c=0;
+  			for(i=0;i<=10;i++) {
+  				System.out.print(c+" ");
+  				c=a+b;
+  				a=b;
+  				b=c;
+      
+  			}
+  
+  System.out.println(" ");
+  System.out.println("-----------------Reverse a Number-----------------");	
+  System.out.println(" "); 
+			  
+			  String number="1234";
+			  String reverse="";
+			  System.out.println("Actual Number --> "+number);
+			  for(i=number.length()-1;i>=0;i--) {
+				  reverse+=number.charAt(i);
+			  }
+			  System.out.println("After Reverse --> "+reverse);
+			  
+  
+  System.out.println(" ");
+  System.out.println("-----------------Write code for Palindrom Number-----------------");	
+  System.out.println(" "); 
+  
+			  String text="1110";
+			  String reverce="";
+			  for(i=text.length()-1;i>=0;i--) {
+				  
+				  reverce+=text.charAt(i) ;			  
+			  }
+			  if(reverce.equals(text)) {
+				  System.out.println(text+" --> this is a palindrom");
+			  }
+			  else {
+				  System.out.println(text+" --> this is not palindrom");
+			  }
+  
+  System.out.println(" ");
+  System.out.println("-----------------Write a code for Factorial-----------------");	
+  System.out.println(" "); 
+  
+			  int num=5;
+			  int fact=0;
+			  for(i=1;i<=5;i++) {
+				  fact+=num;
+			  }
+			  System.out.println("Factorial of "+num+" is --> "+fact);
+			  		  
+			 }
+}
+___________________________________________________________________________________OUTPUT________________________________________________________________________________________________
+
+Print a pattern where prime numbers are printed in a matrix (e.g., 5x5), and non-prime numbers are replaced with X.
+ 
+X 	2 	3	  X   5	
+ 
+X 	7	  X  	X   X 	
+ 
+11	X 	13	X 	X 	
+ 
+X 	17	X 	19	X 	
+ 
+X 	X 	23	X 	X 	
+ 
+ 
+-----------------Write a code for Fibonacci Series-----------------
+ 
+0 1 1 2 3 5 8 13 21 34 55  
+-----------------Reverse a Number-----------------
+ 
+Actual Number --> 1234
+After Reverse --> 4321
+ 
+-----------------Write code for Palindrom Number-----------------
+ 
+1001 --> this is a palindrom
+ 
+-----------------Write a code for Factorial-----------------
+ 
+Factorial of 5 is --> 25
+
+
+
