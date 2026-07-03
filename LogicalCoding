@@ -93,9 +93,9 @@ ________________________________________________________________________________
 
 Print a pattern where prime numbers are printed in a matrix (e.g., 5x5), and non-prime numbers are replaced with X.
  
-X 	2 	3	  X   5	
+X 	2  	3   X   5	
  
-X 	7	  X  	X   X 	
+X 	7   X  	X   X 	
  
 11	X 	13	X 	X 	
  
